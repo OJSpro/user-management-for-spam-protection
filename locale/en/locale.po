@@ -1,0 +1,97 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: User Management by OJSpro\n"
+"PO-Revision-Date: 2026-04-24\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.userManagementOjspro.displayName"
+msgstr "User Management by OJSpro"
+
+msgid "plugins.generic.userManagementOjspro.description"
+msgstr "Adds invisible reCAPTCHA v3 to the registration form and provides bulk spam user cleanup tools."
+
+msgid "plugins.generic.userManagementOjspro.settings.title"
+msgstr "User Management Settings"
+
+msgid "plugins.generic.userManagementOjspro.settings.captchaSection"
+msgstr "reCAPTCHA v3 (Invisible Captcha)"
+
+msgid "plugins.generic.userManagementOjspro.settings.captchaSection.description"
+msgstr "Google reCAPTCHA v3 silently scores each registration. Submissions scoring below the threshold are blocked without any user interaction. Get your keys at <a href=\"https://www.google.com/recaptcha/admin\" target=\"_blank\">Google reCAPTCHA Admin Console</a>."
+
+msgid "plugins.generic.userManagementOjspro.settings.captchaEnabled"
+msgstr "Enable reCAPTCHA v3 on the registration form"
+
+msgid "plugins.generic.userManagementOjspro.settings.recaptchaSiteKey"
+msgstr "Site Key (public)"
+
+msgid "plugins.generic.userManagementOjspro.settings.recaptchaSecretKey"
+msgstr "Secret Key (private)"
+
+msgid "plugins.generic.userManagementOjspro.settings.recaptchaScoreThreshold"
+msgstr "Minimum Score Threshold (0.0 – 1.0)"
+
+msgid "plugins.generic.userManagementOjspro.settings.recaptchaScoreThreshold.description"
+msgstr "Registrations scoring below this threshold will be blocked. Default: 0.5. Higher = stricter."
+
+msgid "plugins.generic.userManagementOjspro.settings.spamSection"
+msgstr "Spam User Cleanup"
+
+msgid "plugins.generic.userManagementOjspro.settings.spamSection.description"
+msgstr "Find and permanently remove spam user accounts. Matched users will be merged into your admin account and then deleted. <strong>This action cannot be undone.</strong>"
+
+msgid "plugins.generic.userManagementOjspro.settings.registeredAfter"
+msgstr "Registered After (date)"
+
+msgid "plugins.generic.userManagementOjspro.settings.registeredBefore"
+msgstr "Registered Before (date)"
+
+msgid "plugins.generic.userManagementOjspro.settings.onlyDisabled"
+msgstr "Only disabled/blocked users"
+
+msgid "plugins.generic.userManagementOjspro.settings.missingGivenName"
+msgstr "Missing first name (given name)"
+
+msgid "plugins.generic.userManagementOjspro.settings.missingFamilyName"
+msgstr "Missing last name (family name)"
+
+msgid "plugins.generic.userManagementOjspro.settings.missingBothNames"
+msgstr "Missing both first and last name"
+
+msgid "plugins.generic.userManagementOjspro.settings.previewBtn"
+msgstr "Preview Matching Users"
+
+msgid "plugins.generic.userManagementOjspro.settings.deleteBtn"
+msgstr "Delete All Matching Users"
+
+msgid "plugins.generic.userManagementOjspro.settings.previewResult"
+msgstr "Matched users: %s"
+
+msgid "plugins.generic.userManagementOjspro.settings.deleteConfirm"
+msgstr "Are you sure you want to permanently delete %s user(s)? This cannot be undone."
+
+msgid "plugins.generic.userManagementOjspro.settings.deleteResult"
+msgstr "Successfully deleted %s user(s)."
+
+msgid "plugins.generic.userManagementOjspro.settings.noFilters"
+msgstr "Please select at least one filter before previewing or deleting users."
+
+msgid "plugins.generic.userManagementOjspro.settings.noMatch"
+msgstr "No users matched the selected filters."
+
+msgid "plugins.generic.userManagementOjspro.settings.processing"
+msgstr "Processing, please wait..."
+
+msgid "plugins.generic.userManagementOjspro.captchaFailed"
+msgstr "reCAPTCHA verification failed. Your submission appears to be automated. Please try again or contact the site administrator."
+
+msgid "plugins.generic.userManagementOjspro.captchaError"
+msgstr "reCAPTCHA could not be verified. Please try again."
+
+msgid "plugins.generic.userManagementOjspro.error.noAdminUser"
+msgstr "Could not identify the current admin user. Please log in and try again."
+
+msgid "plugins.generic.userManagementOjspro.error.selfMerge"
+msgstr "Cannot merge a user into themselves."
